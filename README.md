@@ -29,5 +29,5 @@ L'exploration et l'entraînement sont dans [EDA_ML.ipynb](src/EDA_ML.ipynb), qui
 
 ## Limites
 
-- Pas d'authentification, et pas encore de tests automatisés.
+- Pas d'authentification. Les tests ne couvrent que la prédiction, pas l'enregistrement des patients.
 - Un seul découpage entraînement et test, sur un petit jeu de données.
