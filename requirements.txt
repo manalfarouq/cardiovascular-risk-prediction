@@ -1,9 +1,10 @@
 pandas
 numpy
 matplotlib
-scikit-learn
+scikit-learn==1.7.2
 seaborn
 pytest
+httpx
 joblib
 pydantic
 fastapi
